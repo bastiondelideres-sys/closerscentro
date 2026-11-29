@@ -1,0 +1,7 @@
+{
+  "name": "centro-de-closers",
+  "private": true,
+  "description": "Centro de Closers de Instituto Nave: sitio estático + funciones en /api",
+  "engines": { "node": ">=18" },
+  "dependencies": { "web-push": "^3.6.7" }
+}
